@@ -1,0 +1,22 @@
+# Restaurante – Semana 5
+
+**Carlos Macías Villena**
+
+Para esta tarea partí del proyecto de Restaurante que vimos en clase. Dejé el formulario de Productos y agregué dos opciones al menú: **Roles** y **Usuarios**. En ambas se puede guardar, ver, actualizar y eliminar registros. Cada usuario se guarda con un rol asignado.
+
+El proyecto está hecho en C# con Windows Forms. Usa Entity Framework Core para guardar los datos en SQL Server.
+
+## Cómo abrir el proyecto
+
+Necesitas Visual Studio con **Desarrollo de escritorio de .NET**, el SDK de .NET 10 y SQL Server.
+
+1. Si todavía no tienes la base `RestauranteSemana5`, abre `RestauranteSemana5.sql` en SQL Server Management Studio (SSMS) y ejecútalo. El script crea la base, las tablas y un par de categorías de ejemplo para Productos.
+2. Abre `Restaurante.slnx` en Visual Studio. Si se solicita, restaura los paquetes NuGet.
+3. El proyecto se conecta a `.\SQLEXPRESS` con autenticación de Windows. Si tu instancia tiene otro nombre, cambia el servidor en `Datos/RestauranteDbContext.cs`.
+4. Presiona **F5** para abrir el menú principal.
+
+## Cómo probarlo
+
+1. Entra en **Roles** y guarda un rol, por ejemplo, **Cajero**. Verás el registro en la tabla. Selecciónalo, cambia el nombre en el campo de arriba y pulsa **Actualizar**.
+2. Entra en **Usuarios** y registra un usuario de prueba. Elige uno de los roles que ya guardaste. La tabla muestra el nombre del rol y, al seleccionar una fila, puedes editar los datos en los campos de arriba.
+3. Si quieres probar **Eliminar**, usa registros de prueba. Un rol no se puede borrar mientras esté asignado a un usuario.
